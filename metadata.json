@@ -1,0 +1,8 @@
+{
+  "name": "TRAFFIX AI — Intelligent Multi-Agent Smart City Simulator",
+  "description": "Beyond Traffic. Towards Intelligent Cities. An interactive multi-agent smart city simulation demonstrating A*, BFS, DFS, Tabular Q-Learning, MDP, and rule-based coordination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
